@@ -11,10 +11,12 @@ namespace AA0000
         public float rotationSpeed = 1.0f;
 
 
+
         // Start is called before the first frame update
         void Start()
         {
             rotationPoint = transform.position;
+            whatever = 4+1;
         }
 
         // Update is called once per frame
